@@ -1,0 +1,593 @@
+.resultContainer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.successHeader {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, rgba(0, 200, 0, 0.1) 0%, rgba(0, 112, 243, 0.1) 100%);
+  border-radius: 15px;
+  border: 1px solid rgba(0, 200, 0, 0.2);
+}
+
+.checkmark {
+  display: inline-flex;
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #00c800 0%, #00aa00 100%);
+  color: white;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  animation: popIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.successHeader h2 {
+  color: #00c800;
+  margin: 1rem 0 0.5rem;
+  font-size: 1.8rem;
+}
+
+.successHeader p {
+  color: #666;
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* Grid Layout */
+.gridLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Meme Section */
+.memeSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.memeCard {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 112, 243, 0.2);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.memeCard:hover {
+  transform: translateY(-5px);
+}
+
+.memeImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 450px;
+  object-fit: cover;
+  flex: 1;
+}
+
+.memeActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  background: rgba(0, 112, 243, 0.05);
+  border-top: 1px solid rgba(0, 112, 243, 0.1);
+}
+
+.downloadBtn,
+.shareBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  color: white;
+}
+
+.downloadBtn {
+  background: linear-gradient(135deg, #0070f3 0%, #005cc5 100%);
+}
+
+.downloadBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 112, 243, 0.4);
+}
+
+.shareBtn {
+  background: linear-gradient(135deg, #E1306C 0%, #C13584 25%, #833AB4 50%, #5851DB 75%, #405DE6 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.shareBtn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s;
+}
+
+.shareBtn:hover::before {
+  left: 100%;
+}
+
+.shareBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(225, 48, 108, 0.5);
+}
+
+/* Details Column */
+.detailsColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Details Section */
+.detailsSection {
+  background: white;
+  padding: 1.25rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 112, 243, 0.1);
+}
+
+.detailsSection h3 {
+  color: #0070f3;
+  font-size: 1rem;
+  margin: 0 0 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0.5rem 0;
+  gap: 1rem;
+}
+
+.detailRow:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-weight: 600;
+  color: #555;
+  min-width: 80px;
+  font-size: 0.9rem;
+}
+
+.value {
+  color: #666;
+  text-align: right;
+  flex: 1;
+  word-break: break-word;
+  font-size: 0.9rem;
+}
+
+/* Councillor Section */
+.councillorSection {
+  background: white;
+  padding: 1.25rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 112, 243, 0.1);
+}
+
+.councillorSection h3 {
+  color: #0070f3;
+  font-size: 1rem;
+  margin: 0 0 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.councillorCard {
+  background: rgba(0, 112, 243, 0.02);
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  border: 1px solid rgba(0, 112, 243, 0.1);
+}
+
+.councillorImage {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #0070f3;
+  flex-shrink: 0;
+}
+
+.councillorInfo {
+  flex: 1;
+}
+
+.councillorInfo h4 {
+  margin: 0 0 0.35rem;
+  color: #333;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.zone {
+  margin: 0.2rem 0;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.contact {
+  display: inline-block;
+  margin-top: 0.35rem;
+  color: #0070f3;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: color 0.3s ease;
+}
+
+.contact:hover {
+  color: #005cc5;
+}
+
+/* Official Complaint Channels */
+.officialChannels {
+  background: linear-gradient(135deg, rgba(255, 153, 0, 0.08) 0%, rgba(255, 107, 107, 0.08) 100%);
+  border: 2px solid rgba(255, 153, 0, 0.3);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 2rem 0;
+}
+
+.officialChannels h3 {
+  color: #ff6b00;
+  margin: 0 0 0.75rem;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.officialChannelsDesc {
+  color: #666;
+  margin: 0 0 1.25rem;
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.channelButtons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.govPortalBtn,
+.appStoreBtn {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 2px solid;
+}
+
+.govPortalBtn {
+  background: linear-gradient(135deg, rgba(0, 112, 243, 0.05) 0%, rgba(0, 92, 197, 0.05) 100%);
+  border-color: rgba(0, 112, 243, 0.3);
+}
+
+.govPortalBtn:hover {
+  background: linear-gradient(135deg, rgba(0, 112, 243, 0.1) 0%, rgba(0, 92, 197, 0.1) 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 112, 243, 0.2);
+}
+
+.appStoreBtn {
+  background: linear-gradient(135deg, rgba(34, 139, 34, 0.05) 0%, rgba(0, 128, 0, 0.05) 100%);
+  border-color: rgba(34, 139, 34, 0.3);
+}
+
+.appStoreBtn:hover {
+  background: linear-gradient(135deg, rgba(34, 139, 34, 0.1) 0%, rgba(0, 128, 0, 0.1) 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(34, 139, 34, 0.2);
+}
+
+.btnIcon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.btnContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+.btnContent strong {
+  color: #333;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.btnContent span {
+  color: #666;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.officialNote {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 0.875rem;
+  border-radius: 8px;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #555;
+  border-left: 4px solid #ff6b00;
+}
+
+.officialNote strong {
+  color: #ff6b00;
+}
+
+/* Actions */
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid rgba(0, 112, 243, 0.1);
+}
+
+.viewDetailsBtn,
+.copyBtn,
+.reportBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: white;
+}
+
+.copyBtn {
+  background: linear-gradient(135deg, #0070f3 0%, #005cc5 100%);
+}
+
+.copyBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 112, 243, 0.4);
+}
+
+.reportBtn {
+  background: linear-gradient(135deg, #666 0%, #444 100%);
+}
+
+.reportBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.viewDetailsBtn {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.viewDetailsBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+@media (max-width: 992px) {
+  .gridLayout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .memeActions {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.875rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .resultContainer {
+    margin: 0;
+  }
+
+  .successHeader {
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .successHeader h2 {
+    font-size: 1.5rem;
+  }
+
+  .gridLayout {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .officialChannels {
+    padding: 1rem;
+    margin: 1.5rem 0;
+  }
+
+  .officialChannels h3 {
+    font-size: 1.1rem;
+  }
+
+  .officialChannelsDesc {
+    font-size: 0.85rem;
+  }
+
+  .channelButtons {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .govPortalBtn,
+  .appStoreBtn {
+    padding: 0.875rem 1rem;
+    gap: 0.75rem;
+  }
+
+  .btnIcon {
+    font-size: 1.5rem;
+  }
+
+  .btnContent strong {
+    font-size: 0.9rem;
+  }
+
+  .btnContent span {
+    font-size: 0.75rem;
+  }
+
+  .officialNote {
+    font-size: 0.8rem;
+    padding: 0.75rem;
+  }
+
+  .memeActions {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    padding: 0.875rem;
+  }
+
+  .downloadBtn,
+  .shareBtn {
+    padding: 0.875rem 1rem;
+    font-size: 0.85rem;
+    gap: 0.4rem;
+  }
+
+  .downloadBtn svg,
+  .shareBtn svg {
+    font-size: 1rem;
+  }
+
+  .detailsSection,
+  .councillorSection {
+    padding: 1rem;
+  }
+
+  .detailsSection h3,
+  .councillorSection h3 {
+    font-size: 0.95rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .councillorCard {
+    padding: 0.875rem;
+    gap: 0.75rem;
+  }
+
+  .councillorImage {
+    width: 70px;
+    height: 70px;
+  }
+
+  .councillorInfo h4 {
+    font-size: 0.95rem;
+  }
+
+  .actions {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+  }
+
+  .viewDetailsBtn,
+  .copyBtn,
+  .reportBtn {
+    padding: 0.8rem 1rem;
+    font-size: 0.85rem;
+    gap: 0.5rem;
+  }
+
+  .detailRow {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.4rem 0;
+  }
+
+  .value {
+    text-align: left;
+    font-size: 0.85rem;
+  }
+
+  .label {
+    font-size: 0.85rem;
+    min-width: 70px;
+  }
+}

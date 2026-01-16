@@ -1,0 +1,306 @@
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 2rem 1rem;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.header h1 {
+  color: #0070f3;
+  font-size: 2.2rem;
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.memeSection {
+  margin-bottom: 2rem;
+}
+
+.memeContainer {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 32px rgba(0, 112, 243, 0.2);
+  text-align: center;
+}
+
+.meme {
+  max-width: 100%;
+  max-height: 600px;
+  border-radius: 8px;
+  object-fit: contain;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.shareSection {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 112, 243, 0.15);
+  margin-bottom: 2rem;
+  border: 2px solid #0070f3;
+}
+
+.shareSection h2 {
+  color: #0070f3;
+  font-size: 1.3rem;
+  margin: 0 0 2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.shareTexts {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.textBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: #f9f9f9;
+  padding: 1.2rem;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.textBox label {
+  font-weight: 700;
+  color: #0070f3;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-family: 'Courier New', monospace;
+  background: white;
+  resize: vertical;
+  min-height: 80px;
+  line-height: 1.5;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #0070f3;
+  box-shadow: 0 0 0 3px rgba(0, 112, 243, 0.1);
+}
+
+.copyBtn {
+  width: 100%;
+  background: rgba(0, 112, 243, 0.1);
+  color: #0070f3;
+  border: 1px solid #0070f3;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.copyBtn:hover {
+  background: #0070f3;
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 112, 243, 0.3);
+}
+
+.shareButtons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.twitterBtn,
+.whatsappBtn,
+.downloadBtn {
+  padding: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.twitterBtn {
+  background: linear-gradient(135deg, #1da1f2 0%, #1a91da 100%);
+  color: white;
+}
+
+.twitterBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(29, 161, 242, 0.5);
+}
+
+.whatsappBtn {
+  background: linear-gradient(135deg, #25d366 0%, #20ba5e 100%);
+  color: white;
+}
+
+.whatsappBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(37, 211, 102, 0.5);
+}
+
+.downloadBtn {
+  background: linear-gradient(135deg, #ff9800 0%, #e68900 100%);
+  color: white;
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+.downloadBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(255, 152, 0, 0.5);
+}
+
+.footer {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.backBtn,
+.leaderboardBtn {
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.backBtn {
+  background: linear-gradient(135deg, #0070f3 0%, #005cc5 100%);
+  color: white;
+}
+
+.backBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 112, 243, 0.5);
+}
+
+.leaderboardBtn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.leaderboardBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.5);
+}
+
+.loadingBox,
+.errorBox {
+  background: white;
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  box-shadow: 0 8px 32px rgba(0, 112, 243, 0.2);
+  text-align: center;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.spinner {
+  display: inline-block;
+  width: 3rem;
+  height: 3rem;
+  border: 4px solid rgba(0, 112, 243, 0.3);
+  border-top-color: #0070f3;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loadingBox p,
+.errorBox h1,
+.errorBox p {
+  color: #333;
+  margin: 0.5rem 0;
+}
+
+.errorBox h1 {
+  color: #d32f2f;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .header h1 {
+    font-size: 1.8rem;
+  }
+
+  .shareSection {
+    padding: 1.5rem;
+  }
+
+  .shareButtons {
+    grid-template-columns: 1fr;
+  }
+
+  .downloadBtn {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  .footer {
+    flex-direction: column;
+  }
+
+  .backBtn,
+  .leaderboardBtn {
+    width: 100%;
+  }
+}

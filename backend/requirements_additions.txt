@@ -1,0 +1,12 @@
+# Add these packages to your existing requirements.txt
+
+# Rate Limiting
+slowapi==0.1.9
+
+# File Validation (Pillow already in requirements but ensuring it's there)
+Pillow==10.1.0
+
+# CAPTCHA Verification
+httpx==0.25.2  # Already in requirements
+
+# Note: All other dependencies are already in the main requirements.txt

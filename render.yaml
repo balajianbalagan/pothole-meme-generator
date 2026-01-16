@@ -1,0 +1,53 @@
+services:
+  - type: web
+    name: pothole-backend
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: "pip install -r backend/requirements.txt"
+    startCommand: "uvicorn backend.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: DEBUG
+        value: "False"
+      - key: ENABLE_IMAGE_GENERATION
+        value: "True"
+      - key: ENABLE_RATE_LIMITING
+        value: "True"
+      - key: ENABLE_CAPTCHA
+        value: "True"
+      - key: ENABLE_FRONTEND_MEME_GENERATION
+        value: "False"
+      - key: RATE_LIMIT_UPLOAD
+        value: "3/hour"
+      - key: RATE_LIMIT_LEADERBOARD
+        value: "60/hour"
+      - key: RATE_LIMIT_COUNCILLOR_MEME
+        value: "30/hour"
+      - key: RATE_LIMIT_REVERSE_GEOCODE
+        value: "100/hour"
+      - key: RATE_LIMIT_CONFIG
+        value: "60/hour"
+      - key: RATE_LIMIT_IMAGES
+        value: "200/hour"
+      - key: MAX_IMAGE_SIZE_MB
+        value: "5"
+      - key: LOCATION_DUPLICATE_RADIUS_M
+        value: "50"
+      - key: LOCATION_DUPLICATE_DAYS
+        value: "7"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: pothole-db
+          property: connectionString
+      - key: TURNSTILE_SECRET_KEY
+        sync: false
+
+  - type: pserv
+    name: pothole-db
+    env: postgres
+    region: oregon
+    plan: free
+    ipAllowList: []
+    databaseName: pothole_db
+    databaseUser: pothole_user
+    preDeployCommand: "echo 'Database will be created automatically'"

@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(find:*)",
+      "Bash(python download_councillor_images.py:*)",
+      "Bash(set NEXT_PUBLIC_ENABLE_BACKEND=false)",
+      "Bash(curl:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(pip install:*)",
+      "Bash(python -m uvicorn:*)",
+      "Bash(ls:*)",
+      "Bash(git push:*)",
+      "Bash(move \"d:\\build2learn\\GCC_DIVISION.geojson\" \"d:\\build2learn\\backend\\GCC_DIVISION.geojson\")",
+      "Bash(mv:*)",
+      "Bash(python:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

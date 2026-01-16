@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: pothole-temp-backend
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: "pip install -r temp_backend/requirements.txt"
+    startCommand: "uvicorn temp_backend.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: CORS_ORIGINS
+        value: "https://broad-meadow-2479.vijibalaji2003.workers.dev"

@@ -1,0 +1,122 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, rgba(0, 112, 243, 0.02) 0%, rgba(0, 112, 243, 0.05) 100%);
+  padding: 2rem 1rem;
+}
+
+.header {
+  max-width: 1000px;
+  margin: 0 auto 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #0070f3;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background: rgba(0, 112, 243, 0.1);
+}
+
+.backButton:hover {
+  background: rgba(0, 112, 243, 0.15);
+  transform: translateX(-3px);
+}
+
+.title {
+  color: #00c800;
+  font-size: 2rem;
+  margin: 0;
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.main {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.formSection {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 112, 243, 0.1);
+}
+
+.formHeader {
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.formHeader h1 {
+  color: #0070f3;
+  font-size: 2.2rem;
+  margin: 0 0 0.75rem;
+}
+
+.formHeader p {
+  color: #666;
+  font-size: 1.1rem;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.resultSection {
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .formSection {
+    padding: 1.5rem;
+  }
+
+  .formHeader h1 {
+    font-size: 1.8rem;
+  }
+
+  .formHeader p {
+    font-size: 1rem;
+  }
+}
